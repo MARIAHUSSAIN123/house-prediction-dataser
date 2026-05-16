@@ -1,0 +1,35 @@
+# House Price Prediction Project
+
+This project is based on Machine Learning using Linear Regression.
+
+## Dataset
+The dataset contains housing information such as:
+- Area
+- Bedrooms
+- Bathrooms
+- Parking
+- Stories
+- Price
+
+## Project Workflow
+1. Data Loading
+2. Data Preprocessing
+3. Encoding Categorical Data
+4. Feature Scaling
+5. Train-Test Split
+6. Linear Regression Model
+7. Model Evaluation
+
+## Technologies Used
+- Python
+- Pandas
+- NumPy
+- Scikit-learn
+- Matplotlib
+- Google Colab
+
+## Objective
+The objective of this project is to predict house prices using machine learning techniques.
+
+## Author
+Maria Hussain
